@@ -1,0 +1,45 @@
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'mapapp/css/map.css' %}">
+{% endblock extra_css %}
+
+<!-- === LEFT SIDEBAR: Explore Events Panel === -->
+<div class="sidebar sidebar-left">
+  <div class="panel panel-default sidebar-desktop-panel">
+    <div class="panel-heading">
+      <h4 class="panel-title">Explore Events</h4>
+    </div>
+
+    <!-- Scrollable inner content -->
+    <div class="panel-body sticky-scroll sidebar-desktop-body">
+      <div class="filter-toolbar">
+        <input type="text" id="event-search" class="form-control" placeholder="Search Events..." />
+
+        <select id="event-filter" class="form-control mb-2">
+          <option value="all">Showing All Events</option>
+          <option value="my">Showing My Events</option>
+          <option value="saved">Showing Saved Events</option>
+          <option value="recommended">Showing Recommended Events</option>
+          {% if user_is_admin %}
+          <option value="user_only">Showing User-Created Events Only</option>
+          <option value="admin_only">Showing Admin-Created Events Only</option>
+          {% endif %}
+        </select>
+
+        <div class="text-right mb-2">
+          <a href="#" id="clear-filters" style="font-size: 0.85em;">Clear filters</a>
+        </div>
+
+        <div class="btn-group btn-group-sm mt-2 mb-2" id="date-filter-buttons" role="group">
+          <button type="button" class="btn btn-outline-secondary date-btn active" data-range="all">All</button>
+          <button type="button" class="btn btn-outline-secondary date-btn" data-range="today">Today</button>
+          <button type="button" class="btn btn-outline-secondary date-btn" data-range="week">This Week</button>
+          <button type="button" class="btn btn-outline-secondary date-btn" data-range="month">This Month</button>
+        </div>
+      </div>
+
+      <div id="explore-event-list"></div>
+    </div>
+  </div>
+</div>

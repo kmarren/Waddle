@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+{% load static %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{% static 'users/css/auth.css' %}">
+{% endblock extra_css %}
+{% block content %}
+  <div class="center-content fade-in">
+    <h1>Waddle</h1>
+    <h3>Create your account.</h3>
+    <img src="{% static 'images/rooster.png' %}"
+         alt="Rooster"
+         class="rooster-image">
+    <form method="POST" novalidate>
+      {% csrf_token %}
+      <!-- Username -->
+      <div class="form-group {% if form.username.errors %}has-error{% endif %}">
+        {{ form.username.label_tag }}
+        {{ form.username }}
+        <small id="username-check" class="form-error" style="display: none;"></small>
+        {% for error in form.username.errors %}<div class="form-error">{{ error }}</div>{% endfor %}
+      </div>
+      <!-- Email -->
+      <div class="form-group {% if form.email.errors %}has-error{% endif %}">
+        {{ form.email.label_tag }}
+        {{ form.email }}
+        <small id="email-check" class="form-error" style="display: none;"></small>
+        {% for error in form.email.errors %}<div class="form-error">{{ error }}</div>{% endfor %}
+      </div>
+      <!-- Password1 -->
+      <div class="form-group password-wrapper {% if form.password1.errors %}has-error{% endif %}">
+        {{ form.password1.label_tag }}
+        {{ form.password1 }}
+        <span class="toggle-password" onclick="togglePassword('id_password1')">Show</span>
+        <div id="password-strength">
+          <div class="bar"></div>
+        </div>
+        {% for error in form.password1.errors %}<div class="form-error">{{ error }}</div>{% endfor %}
+      </div>
+      <!-- Password2 -->
+      <div class="form-group password-wrapper {% if form.password2.errors %}has-error{% endif %}">
+        {{ form.password2.label_tag }}
+        {{ form.password2 }}
+        <span class="toggle-password" onclick="togglePassword('id_password2')">Show</span>
+        {% for error in form.password2.errors %}<div class="form-error">{{ error }}</div>{% endfor %}
+      </div>
+
+      {% if form.non_field_errors %}
+        <div class="alert alert-danger fade-in">
+          <ul>
+            {% for error in form.non_field_errors %}<li>{{ error }}</li>{% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+      <button type="submit" class="btn-primary">Register</button>
+    </form>
+    
+    <p>
+      Already have an account? <a href="{% url 'login' %}">Login here</a>.
+    </p>
+  </div>
+
+  <script>
+  // Toggle show/hide password
+  function togglePassword(fieldId) {
+      const field = document.getElementById(fieldId);
+      const toggle = field.nextElementSibling;
+      field.type = field.type === "password" ? "text" : "password";
+      toggle.textContent = field.type === "password" ? "Show" : "Hide";
+  }
+
+  // Password strength bar logic
+  const passwordInput = document.getElementById('id_password1');
+  const bar = document.querySelector('#password-strength .bar');
+
+  passwordInput?.addEventListener('input', function () {
+      const val = passwordInput.value;
+      const score = getPasswordStrength(val);
+      const percent = Math.min(score * 25, 100);
+
+      bar.style.width = percent + '%';
+      bar.style.backgroundColor = score <= 1 ? '#dc3545' : score === 2 ? '#ffc107' : '#28a745';
+  });
+
+  function getPasswordStrength(pw) {
+      let score = 0;
+      if (pw.length >= 8) score++;
+      if (/[A-Z]/.test(pw) && /[a-z]/.test(pw)) score++;
+      if (/\d/.test(pw)) score++;
+      if (/[\W_]/.test(pw)) score++;
+      return score;
+  }
+
+  // Live username check
+  document.getElementById('id_username')?.addEventListener('input', function () {
+      const username = this.value;
+      const el = document.getElementById('username-check');
+
+      if (username.length < 3) {
+          el.textContent = 'Username must be at least 3 characters.';
+          el.style.display = 'block';
+          el.style.color = '#dc3545';
+          return;
+      }
+
+      fetch("{% url 'check_username' %}?username=" + encodeURIComponent(username))
+          .then(res => res.json())
+          .then(data => {
+              el.textContent = data.available ? 'Username is available.' : 'Username already taken.';
+              el.style.color = data.available ? '#28a745' : '#dc3545';
+              el.style.display = 'block';
+          });
+  });
+
+
+  // Live email check
+  document.getElementById('id_email')?.addEventListener('input', function () {
+      const email = this.value;
+      const el = document.getElementById('email-check');
+
+      if (email.length < 5 || !email.includes('@')) {
+          el.textContent = 'Please enter a valid email.';
+          el.style.display = 'block';
+          el.style.color = '#dc3545';
+          return;
+      }
+
+      fetch("{% url 'check_email' %}?email=" + encodeURIComponent(email))
+          .then(res => res.json())
+          .then(data => {
+              el.textContent = data.available ? 'Email is available.' : 'Email already taken.';
+              el.style.color = data.available ? '#28a745' : '#dc3545';
+              el.style.display = 'block';
+          });
+  });
+  </script>
+{% endblock content %}

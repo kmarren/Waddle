@@ -1,0 +1,36 @@
+{% load static %}
+
+
+<!-- 1. fuse, jQuery, Bootstrap, Toastify -->
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2/dist/fuse.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<!-- 2. Mapbox -->
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.10.0/mapbox-gl.js"></script>
+
+<!-- 3. Select2 for selection-->
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+<!-- 4. Global JS variables -->
+<script>
+    window.MAPBOX_ACCESS_TOKEN = '{{ MAPBOX_ACCESS_TOKEN }}';
+    window.CURRENT_USER_ID = '{{ request.user.id }}';
+    window.USER_IS_ADMIN = '{{ request.user.is_staff|yesno:"true,false" }}';
+    window.ADMIN_IDS = '{{ admin_ids|safe }}';
+    window.EVENTS_DATA = '{{ events_data|escapejs }}';
+    window.CENTER_EVENT_ID = '{{ center_event_id }}';
+    window.CSRF_TOKEN = '{{ csrf_token }}';
+    window.SAVED_EVENT_IDS = JSON.parse('{{ saved_event_ids|safe|escapejs }}');
+    window.USER_INTEREST_TAG_IDS = JSON.parse('{{ user_interest_ids|safe|escapejs }}');
+    window.ACCOUNT_MODAL_URL = "{% url 'account_modal' %}";
+    window.UPDATE_INTERESTS_URL = "{% url 'update_interests' %}";
+    window.TOGGLE_SAVE_EVENT_URL = "{% url 'toggle_save_event' %}";
+    window.PREDEFINED_LOCATIONS = "{{ predefined_locations|safe|escapejs }}";
+    window.SHOW_ONBOARDING_AFTER_LOAD = "{{ show_onboarding|yesno:'true,false' }}";
+</script>
+
+<!-- 5. Map logic -->
+<script type="module" src="{% static 'mapapp/js/main.js' %}"></script>

@@ -1,0 +1,115 @@
+/* --- Map Container --- */
+#map {
+  position: absolute; /* Map overlays the full viewport below the navbar */
+  top: 50px; /* Leaves space for a fixed navbar */
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 35; /* Ensures it's layered appropriately */
+}
+
+/* --- Marker & Pulse Styling --- */
+.mapboxgl-marker {
+width: 40px;
+height: 40px;
+border-radius: 50%; /* Circular marker shape */
+cursor: pointer; /* Pointer cursor on hover */
+filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3)); /* Subtle shadow for depth */
+}
+
+.mapboxgl-marker.pulse {
+position: relative;
+z-index: 9999; /* Sits above most elements */
+}
+
+.mapboxgl-marker.pulse::before {
+content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+width: 60px;
+height: 60px;
+margin-left: -30px; /* Centers the pulse effect */
+margin-top: -30px;
+border-radius: 50%; /* Circular pulse shape */
+background: rgba(149, 29, 29, 0.4); /* Red tone for pulse */
+animation: pulse-anim 1.5s ease-out infinite; /* Continuous pulse animation */
+z-index: -1; /* Renders beneath the marker */
+}
+
+/* --- Pulse Animation Keyframes --- */
+@keyframes pulse-anim {
+0% {
+  transform: scale(1);
+  box-shadow: 0 0 0 0 rgba(149, 29, 29, 0.5); /* Initial pulse ring */
+}
+70% {
+  transform: scale(1.2); /* Expands slightly */
+  box-shadow: 0 0 0 10px rgba(149, 29, 29, 0); /* Fades outward */
+}
+100% {
+  transform: scale(1); /* Returns to original size */
+  box-shadow: 0 0 0 0 rgba(149, 29, 29, 0); /* Pulse disappears */
+}
+}
+
+/* --- Popup Fade --- */
+.mapboxgl-popup.fade-out {
+opacity: 0; /* Fully transparent */
+transition: opacity 0.3s ease; /* Smooth fade effect */
+}
+
+/* === Popup with image on the right === */
+.popup-inner-side-layout {
+display: flex; /* Side-by-side layout */
+justify-content: space-between; /* Space between image and text */
+align-items: center;
+padding: 16px;
+gap: 24px; /* Space between elements inside popup */
+max-width: 600px;
+background-color: white;
+font-size: 1.5rem;
+line-height: 1.6;
+}
+
+.popup-inner-side-layout .popup-content {
+flex: 1; /* Takes up available space */
+max-width: 300px; /* Restricts text width for readability */
+word-wrap: break-word; /* Prevents overflow */
+}
+
+.popup-image-side {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100%; /* Matches height of popup content */
+}
+
+.popup-image-side img {
+width: 160px;
+height: auto;
+max-height: 220px; /* Limits image height */
+border-radius: 12px; /* Rounded corners */
+object-fit: cover; /* Maintains aspect ratio while covering container */
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25); /* Slight image shadow */
+}
+
+/* --- Override default popup constraints --- */
+.mapboxgl-popup {
+max-width: none !important; /* Allow full custom width */
+}
+
+.mapboxgl-popup-content {
+max-width: none !important;
+width: auto !important; /* Let content size naturally */
+padding: 0 !important;
+border-radius: 8px; /* Rounded popup box */
+overflow: hidden; /* Clip overflowing content */
+}
+
+/* --- Heading inside popup content --- */
+.popup-content h4 {
+font-weight: 700;
+font-size: 2.0rem; /* Larger for visual hierarchy */
+margin-bottom: 10px; /* Adds space below title */
+}

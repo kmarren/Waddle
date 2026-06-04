@@ -1,0 +1,24 @@
+{% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'mapapp/css/map.css' %}">
+{% endblock extra_css %}
+
+<nav class="navbar custom-navbar">
+  <div class="container-fluid">
+    <div class="navbar-left">
+      <img src="{% static 'images/rooster.png' %}" alt="Rooster" id="rooster" class="rooster-icon">
+      <div class="navbar-title fade-in-text">Waddle Event Tracker</div>
+
+      {% if user.is_authenticated %}
+        <button type="button" class="account-button styled-btn" onclick="openAccountPopup()">Account</button>
+        <form method="post" action="{% url 'logout' %}" style="display:inline;">
+          {% csrf_token %}
+          <button type="submit" class="logout-button styled-btn">Logout</button>
+        </form>
+      {% else %}
+        <a href="{% url 'login' %}" class="styled-btn">Login</a>
+        <a href="{% url 'register' %}" class="styled-btn">Register</a>
+      {% endif %}
+    </div>
+  </div>
+</nav>

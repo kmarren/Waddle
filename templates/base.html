@@ -1,0 +1,47 @@
+<!-- base.html -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      {% block title %}
+        Waddle
+      {% endblock title %}
+    </title>
+    <link rel="icon" href="{% static '/static/favicon.ico' %}">
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+
+    <!-- Global Font Styling -->
+    <style>
+        :root {
+            font-family: Inter, sans-serif;
+            font-feature-settings: 'liga' 1, 'calt' 1;
+        }
+        @supports (font-variation-settings: normal) {
+            :root {
+                font-family: 'InterVariable', sans-serif;
+            }
+        }
+    </style>
+
+    {% block extra_css %}
+    {% endblock extra_css %}
+  </head>
+  <body>
+    {% block navbar %}
+    {% endblock navbar %}
+    <div class="container-fluid">
+      {% block content %}
+      {% endblock content %}
+    </div>
+    {% block scripts %}
+    {% endblock scripts %}
+  </body>
+</html>
+
+<script>window.CSRF_TOKEN = '{{ csrf_token }}';</script>

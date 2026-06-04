@@ -1,0 +1,1446 @@
+[
+  {
+    "model": "mapapp.event",
+    "pk": 1,
+    "fields": {
+      "title": "Farmers Market",
+      "description": "Shop for fresh, locally-grown produce & a variety of South Carolina made products, right on the University of South Carolina campus. Visit the Healthy Carolina Farmers Market on Greene Street from 10 a.m. to 2 p.m.— rain or shine.",
+      "popup_description": "Shop for fresh, locally-grown produce & a variety of South Carolina made products, right on the University of South Carolina campus.",
+      "latitude": 33.99704780477901,
+      "longitude": -81.02708582833088,
+      "location": "Greene Street Middle, RHUU Greene Street - Stage",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "10AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1204925799"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 2,
+    "fields": {
+      "title": "Off-Campus Housing Showcase - Gateway 737",
+      "description": "Looking for off-campus housing? Gateway 737 will have an information table on Davis Field on April 1 from 11am - 2pm. Come out and find your new home.",
+      "popup_description": "Looking for off-campus housing? Gateway 737 will have an information table on Davis Field on April 1 from 11am - 2pm.",
+      "latitude": 27.841975,
+      "longitude": -82.7178689,
+      "location": "Davis Field I - RHUU Side Space 3",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1227079976"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 3,
+    "fields": {
+      "title": "Virtual Reality Mindfulness Lab",
+      "description": "Learn mindfulness, relaxation and resiliency skills using Virtual Reality! Join us on Tuesdays from 12:00-1:30 p.m. in the Center for Health & Well-Being CALM Oasis, Room 215.",
+      "popup_description": "Learn mindfulness, relaxation and resiliency skills using Virtual Reality!",
+      "latitude": 33.99570888437837,
+      "longitude": -81.02708099820266,
+      "location": "Center for Health & Well-Being CALM Oasis, Room 215",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "12PM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%2Devent%26eventid%3D1247732738"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 4,
+    "fields": {
+      "title": "Together We Can Certificate - Mindfulness 101",
+      "description": "Looking for a way to reduce stress, improve focus and enhance your overall well-being? Join us for Mindfulness 101, a presentation designed to introduce students to the transformative benefits of mindfulness and meditation!",
+      "popup_description": "Join us for Mindfulness 101 to learn about the benefits of mindfulness and meditation.",
+      "latitude": 33.9957920152129,
+      "longitude": -81.02708099820266,
+      "location": "Center for Health & Well-Being CALM Oasis, Room 215",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "3PM - 4PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1248409682"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 5,
+    "fields": {
+      "title": "Recovery Dharma",
+      "description": "The mission of Recovery Dharma is to support individuals on their path of recovery from addiction using Buddhist practices and principles. This meeting is open to all students, faculty, and staff who are interested in using these tools to make changes in their life.",
+      "popup_description": "Join Recovery Dharma to support individuals on their path of recovery using Buddhist practices.",
+      "latitude": 33.995758147104944,
+      "longitude": -81.02715898512086,
+      "location": "Center for Health & Well-Being CALM Oasis, Room 215",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "4PM - 5PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1149324130"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 6,
+    "fields": {
+      "title": "Adulting 101 Series: No Joke- Navigating Salary and Benefits",
+      "description": "Congrats! You have been offered the job! They offer a starting salary, are you allowed to ask for more? Then you are given options about retirement packages, what does that even mean? The Career Center will cover introductory information about common questions you may have as you accept your first job!",
+      "popup_description": "The Career Center will cover introductory information about common questions you may have as you accept your first job.",
+      "latitude": 33.9966448,
+      "longitude": -81.0269947,
+      "location": "Russell House University Union 304",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "4PM - 5PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1227128353"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 7,
+    "fields": {
+      "title": "University of South Carolina Trivia Night",
+      "description": "Think you know the most about USC? Join us at the South Caroliniana Library for USC trivia. All of the questions will be based off of our own University Archivist’s trivia book! Enjoy some free food while you and your team answer questions all about USC.",
+      "popup_description": "Test your knowledge of USC history at Trivia Night! Free food included.",
+      "latitude": 33.9983177,
+      "longitude": -81.029944,
+      "location": "South Caroliniana Library, 910 Sumter Street",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "7PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1252611649"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 8,
+    "fields": {
+      "title": "Opera at USC: Palmetto College Tour - USC Sumter",
+      "description": "Opera at USC presents Gianni Schicchi, a comic opera by Puccini, at USC Sumter's Nettles Building, Carpenter Auditorium as part of the Palmetto College Tour in celebration of 100 years of Carolina music.",
+      "popup_description": "Enjoy Opera at USC performing Puccini's Gianni Schicchi at USC Sumter.",
+      "latitude": 33.934075,
+      "longitude": -80.37362,
+      "location": "USC Sumter, Nettles Building, Carpenter Auditorium",
+      "admission_cost": "Free",
+      "date": "2025-04-01",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1259680773"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 9,
+    "fields": {
+      "title": "USC Day Party on Greene Street",
+      "description": "USC's number 1 day party! Students, faculty, staff, and community gather, socialize, and table on Greene Street once a month while a DJ spins new and old-school hip-hop.",
+      "popup_description": "Join the monthly USC Day Party on Greene Street with music and community!",
+      "latitude": 33.9974912,
+      "longitude": -81.025538,
+      "location": "RHUU Greene Street",
+      "admission_cost": "Free",
+      "date": "2025-04-02",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1213856579"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 10,
+    "fields": {
+      "title": "SophoMORE Spring Exploration: Engaging in Undergraduate Research",
+      "description": "Learn how to get involved in research at USC! This session answers your questions about research opportunities, getting paid, and how to start exploring as a sophomore.",
+      "popup_description": "Explore undergraduate research opportunities and how to get involved as a sophomore.",
+      "latitude": 33.9968665,
+      "longitude": -81.02717899999999,
+      "location": "ODK/Mortar Board Room, Russell House",
+      "admission_cost": "Free",
+      "date": "2025-04-02",
+      "time": "4PM - 5PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1227128354"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 11,
+    "fields": {
+      "title": "Recovery Community Dinner",
+      "description": "Join the Gamecock Recovery community for free food and fellowship the first Wednesday of each month! Dinner is followed by a weekly All Recovery meeting.",
+      "popup_description": "Enjoy free food and fellowship at the Recovery Community Dinner hosted by Gamecock Recovery.",
+      "latitude": 33.9936687,
+      "longitude": -81.03304840000001,
+      "location": "Carolina Coliseum Room 4003",
+      "admission_cost": "Free",
+      "date": "2025-04-02",
+      "time": "5PM - 6PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1170960147"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 12,
+    "fields": {
+      "title": "Student Senate Weekly Session",
+      "description": "Attend the weekly session of the Student Senate to discuss and vote on student matters.",
+      "popup_description": "Participate in the Student Senate's weekly session.",
+      "latitude": 33.99682536489615,
+      "longitude": -81.02722013510385,
+      "location": "Russell House Theater",
+      "admission_cost": "Free",
+      "date": "2025-04-02",
+      "time": "5PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1204925800"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 13,
+    "fields": {
+      "title": "Live at the Underground",
+      "description": "A weekly concert series featuring live music every Wednesday in the Russell Underground from 7 p.m. to 10 p.m., ranging from open mic nights to local and touring artists. Free for all USC students with a Carolina Card.",
+      "popup_description": "Enjoy live music at the weekly 'Live at the Underground' concert series.",
+      "latitude": 33.9969014260386,
+      "longitude": -81.0271440739614,
+      "location": "Russell House University Union 009, Russell Underground",
+      "admission_cost": "Free with Carolina Card",
+      "date": "2025-04-02",
+      "time": "7PM - 10PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1210830405"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 14,
+    "fields": {
+      "title": "From Trends to Truth: How Online Narratives Shape Public Perception with Renée DiResta",
+      "description": "Join Renée DiResta for a discussion on how online narratives influence public perception.",
+      "popup_description": "Explore the impact of online narratives on public perception with Renée DiResta.",
+      "latitude": 33.99685115666709,
+      "longitude": -81.02719434333291,
+      "location": "Russell House University Union 303",
+      "admission_cost": "Free",
+      "date": "2025-04-03",
+      "time": "4PM - 6PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1258678265"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 15,
+    "fields": {
+      "title": "That's Some BS! (Boundaries & Self-Care)",
+      "description": "BS! meetings focus on how to take care of yourself, heal your hurt, protect your boundaries, and become a healthy individual—regardless of the choices our loved ones are making. Open to all students whose relationships have been impacted by addiction and toxic expectations.",
+      "popup_description": "Learn about boundaries and self-care in the context of addiction-affected relationships.",
+      "latitude": 33.99366308004973,
+      "longitude": -81.03305401995028,
+      "location": "Carolina Coliseum Room 4003",
+      "admission_cost": "Free",
+      "date": "2025-04-03",
+      "time": "5PM - 6PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1170960148"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 16,
+    "fields": {
+      "title": "First-Gen Networking Dinner for Art, History, Theatre, Film, Political Science, Criminal Justice",
+      "description": "A free networking event for first-generation students to practice their networking skills in a safe and supportive environment. Meet other first-gen students and faculty from your major. The following majors are invited: Art, Film, History, Theatre, Criminal Justice, and Political Science. Check-in at 6:45 p.m.",
+      "popup_description": "Network with peers and faculty at the First-Gen Networking Dinner.",
+      "latitude": 33.99696438163629,
+      "longitude": -81.0270811183637,
+      "location": "Russell House Room 322",
+      "admission_cost": "Free",
+      "date": "2025-04-03",
+      "time": "7PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1224798434"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 17,
+    "fields": {
+      "title": "16th Annual Clyburn Health Equity Lecture",
+      "description": "Join us for the 16th Annual Clyburn Health Equity Lecture featuring keynote speaker Dr. Keshia Pollack Porter, Professor and Chair of the Department of Health Policy and Management at the Johns Hopkins Bloomberg School of Public Health.",
+      "popup_description": "Attend the annual lecture on health equity with Dr. Keshia Pollack Porter.",
+      "latitude": 33.9981198,
+      "longitude": -81.0372168,
+      "location": "The Ballroom of the Pastides Alumni Center",
+      "admission_cost": "Free",
+      "date": "2025-04-04",
+      "time": "10AM - 11AM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1242670406"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 18,
+    "fields": {
+      "title": "Research Center for Child Well-Being Distinguished Speaker Series",
+      "description": "Join the RCCWB for its Distinguished Speaker Series featuring Dr. Velma McBride Murry from Vanderbilt University. Topic: Advancing Behavioral Health Equity for African American Youth through Family-Based and System-Level Preventive Interventions.",
+      "popup_description": "Distinguished Speaker Series hosted by RCCWB featuring Dr. Velma McBride Murry.",
+      "latitude": 34.0063397,
+      "longitude": -81.02797679999999,
+      "location": "Research Center for Child Well-Being, 1400 Pickens St., Suite 400",
+      "admission_cost": "Free",
+      "date": "2025-04-04",
+      "time": "12PM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1179107935"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 19,
+    "fields": {
+      "title": "Implementation Science Seminar",
+      "description": "This seminar will feature presentations from Dr. Christina Andrews on opioid treatment policy and Dr. Heather Bonilha on barriers to implementing evidence-based fluoroscopy protocols.",
+      "popup_description": "Seminar featuring health policy presentations by Dr. Andrews and Dr. Bonilha.",
+      "latitude": 43.072896,
+      "longitude": -89.4075586,
+      "location": "Discovery Building Room 140",
+      "admission_cost": "Free",
+      "date": "2025-04-04",
+      "time": "1PM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1250883393"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 20,
+    "fields": {
+      "title": "Can AI Rewrite the Classics?",
+      "description": "Join this hands-on session to explore the capabilities of AI to analyze and reinterpret classic literature, using tools like NotebookLM. Engage with original editions and test AI-driven literary insights.",
+      "popup_description": "Interactive session testing AI's ability to rewrite literary classics.",
+      "latitude": 33.9944968,
+      "longitude": -81.0278211,
+      "location": "Ernest F. Hollings Special Collections Library, Small Conference Room",
+      "admission_cost": "Free, Registration Required",
+      "date": "2025-04-04",
+      "time": "2PM - 3PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1258678266"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 21,
+    "fields": {
+      "title": "OpenBook 2025: Percival Everett",
+      "description": "Percival Everett will speak about his novel 'James', a reimagining of Adventures of Huckleberry Finn. A USC alum and renowned author, Everett will discuss literature, race, and rewriting classics.",
+      "popup_description": "Meet acclaimed author Percival Everett at OpenBook 2025.",
+      "latitude": 33.9945213,
+      "longitude": -81.03343629999999,
+      "location": "Darla Moore School of Business 101 - Johnson Performance Hall",
+      "admission_cost": "Free",
+      "date": "2025-04-04",
+      "time": "6PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1249487785"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 22,
+    "fields": {
+      "title": "The Joffrey Ballet in Concert with Betsy Blackmon Dance Company and USC Symphony Orchestra",
+      "description": "Experience a special one-night performance by the world-renowned Joffrey Ballet, Betsy Blackmon Dance Company, and USC Symphony Orchestra at the Koger Center for the Arts.",
+      "popup_description": "One-night concert featuring the Joffrey Ballet and USC musicians.",
+      "latitude": 33.9954349,
+      "longitude": -81.0341062,
+      "location": "Koger Center for the Arts",
+      "admission_cost": "Get Tickets",
+      "date": "2025-04-05",
+      "time": "6PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1170980948"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 23,
+    "fields": {
+      "title": "Lunes Latino",
+      "description": "Celebrate Latin culture with music, dancing, and community on Greene Street. Monthly event featuring the best Latin beats from our professional DJ. Open to students, faculty, and staff.",
+      "popup_description": "Celebrate Latin culture with music and fun at Lunes Latino.",
+      "latitude": 33.99677173073143,
+      "longitude": -81.02727376926856,
+      "location": "RHUU Russell House Patio, Patio Stage",
+      "admission_cost": "Free",
+      "date": "2025-04-07",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1213856580"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 24,
+    "fields": {
+      "title": "Stargazing at the Melton Observatory",
+      "description": "Observe celestial objects through the 16-inch Cassegrain telescope and other small telescopes. Open to the public on clear Monday nights.",
+      "popup_description": "Observe celestial objects through the 16-inch Cassegrain telescope and other small telescopes. Open to the public on clear Monday nights.",
+      "latitude": 33.997557,
+      "longitude": -81.0264127,
+      "location": "Melton Observatory 201",
+      "admission_cost": "Free and Open to the Public",
+      "date": "2025-04-07",
+      "time": "8PM - 10PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1242608205"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 26,
+    "fields": {
+      "title": "Recovery Ally Workshop for Students",
+      "description": "Empower students to support peers in recovery from substance use disorder. Learn to confront myths, model allyship, and access recovery resources.",
+      "popup_description": "Empower students to support peers in recovery from substance use disorder. Learn to confront myths, model allyship, and access recovery resources.",
+      "latitude": 33.99371582107903,
+      "longitude": -81.03300127892099,
+      "location": "Carolina Coliseum 2006",
+      "admission_cost": "Free",
+      "date": "2025-04-08",
+      "time": "11AM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1236884052"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 27,
+    "fields": {
+      "title": "Mutual Expectations Workshop and Luncheon",
+      "description": "A program designed to help students and university faculty and staff gain a deeper understanding of one another, fostering a collaborative learning environment.",
+      "popup_description": "A program designed to help students and university faculty and staff gain a deeper understanding of one another, fostering a collaborative learning environment.",
+      "latitude": 33.996928198071465,
+      "longitude": -81.02711730192853,
+      "location": "Russell House Ballroom C",
+      "admission_cost": "FREE",
+      "date": "2025-04-08",
+      "time": "11AM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1225701248"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 29,
+    "fields": {
+      "title": "Together We Can Certificate - How to Fail",
+      "description": "Interactive session focused on strengthening resilience, setting realistic expectations, practicing self-compassion, and developing effective stress-management strategies.",
+      "popup_description": "Interactive session focused on strengthening resilience, setting realistic expectations, practicing self-compassion, and developing effective stress-management strategies.",
+      "latitude": 33.99575198926567,
+      "longitude": -81.02704014791217,
+      "location": "C.A.L.M. Oasis - Center for Health and Well-Being",
+      "admission_cost": "Free",
+      "date": "2025-04-08",
+      "time": "4PM - 5PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1248409683"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 30,
+    "fields": {
+      "title": "Bob Gross - Revolutionary War",
+      "description": "Lecture by Robert Gross discussing the Battle of Lexington and Concord and its origins in the everyday lives of Concord citizens.",
+      "popup_description": "Lecture by Robert Gross discussing the Battle of Lexington and Concord and its origins in the everyday lives of Concord citizens.",
+      "latitude": 33.9977526,
+      "longitude": -81.025626,
+      "location": "Petigru College 108",
+      "admission_cost": "Free",
+      "date": "2025-04-08",
+      "time": "5PM - 7PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1258969800"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 31,
+    "fields": {
+      "title": "The Music of Led Zeppelin with the SC Philharmonic",
+      "description": "A symphonic rock concert featuring the music of Led Zeppelin performed with the SC Philharmonic. Experience iconic hits in a powerful orchestral setting.",
+      "popup_description": "Led Zeppelin's greatest hits with a symphonic twist, performed by SC Philharmonic.",
+      "latitude": 33.9956005,
+      "longitude": -81.0341905,
+      "location": "Koger Center Auditorium",
+      "admission_cost": "$17.50 - $84.00",
+      "date": "2025-04-08",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875332"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 32,
+    "fields": {
+      "title": "Donuts with the Dean of Students",
+      "description": "Stop by the Russell House 2nd Floor Lobby to chat with the Dean of Students staff or grab a free donut. Share your experiences and connect informally with USC leadership.",
+      "popup_description": "Free donuts and casual conversation with the Dean of Students staff.",
+      "latitude": 33.99693477247279,
+      "longitude": -81.0271107275272,
+      "location": "Russell House 2nd Floor Lobby",
+      "admission_cost": "Free",
+      "date": "2025-04-09",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1251975847"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 33,
+    "fields": {
+      "title": "Adulting 101: Sewing Basics Workshop",
+      "description": "Learn basic sewing skills like fixing a button or a hem in this hands-on workshop. Hosted at the Student Success Center mezzanine level in Thomas Cooper Library.",
+      "popup_description": "Learn how to sew a button or hem in this hands-on workshop.",
+      "latitude": 33.9950759,
+      "longitude": -81.0280528,
+      "location": "Thomas Cooper Library - Student Success Center Mezzanine",
+      "admission_cost": "Free",
+      "date": "2025-04-09",
+      "time": "4PM - 5PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1228833535"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 36,
+    "fields": {
+      "title": "Career Champions Level 3: Career Readiness Outcomes",
+      "description": "Learn how to integrate employer-valued competencies into academic and co-curricular experiences to support student success.",
+      "popup_description": "Explore career readiness skills and how to foster them in students.",
+      "latitude": 33.99509826627657,
+      "longitude": -81.02803043372343,
+      "location": "Thomas Cooper Library Level 5 - Career Center Classroom",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "10AM - 11AM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1235240019"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 37,
+    "fields": {
+      "title": "Off-Campus Housing Showcase",
+      "description": "Explore housing options off-campus with representatives from Sawyer on Lincoln. Learn more and find your next home.",
+      "popup_description": "Visit the off-campus housing showcase on Davis Field I.",
+      "latitude": 27.841893817917718,
+      "longitude": -82.71795008208228,
+      "location": "Davis Field I - RHUU Side Space 1",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1245954036"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 38,
+    "fields": {
+      "title": "SophoMORE Halfway There Celebration",
+      "description": "Celebrate the halfway point to graduation for second-year students at USC! Open to the entire university community.",
+      "popup_description": "Celebrate being halfway to graduation with the USC community.",
+      "latitude": 33.99744056320291,
+      "longitude": -81.02558863679708,
+      "location": "RHUU Greene Street",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "11AM - 3PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1214723689"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 39,
+    "fields": {
+      "title": "The Good, the Bad & the Naked of USC History",
+      "description": "Join University Archivist Elizabeth West for a fun and informative walking tour of the Historic Horseshoe and USC traditions.",
+      "popup_description": "Take a historical tour of the Horseshoe with Archivist Elizabeth West.",
+      "latitude": 33.99835523209891,
+      "longitude": -81.02990646790109,
+      "location": "South Caroliniana Library 110",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "12PM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1233125623"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 40,
+    "fields": {
+      "title": "Preparing for SophoMORE Success Workshop",
+      "description": "A workshop for first-year students preparing to enter their second year. Gain tips and strategies for success in your sophomore year.",
+      "popup_description": "Workshop for first-year students moving into sophomore year.",
+      "latitude": 33.99686002587152,
+      "longitude": -81.02718547412847,
+      "location": "ODK/Mortar Board Room",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "5PM - 6PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1227079977"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 42,
+    "fields": {
+      "title": "Student Life Legacy Awards",
+      "description": "Recognizing outstanding students, organizations, faculty, staff, and professionals who demonstrate leadership and community service.",
+      "popup_description": "Celebrate leadership and service at the Student Life Legacy Awards.",
+      "latitude": 33.9968685869468,
+      "longitude": -81.02717691305318,
+      "location": "Russell House Ballroom",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "6PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1213770383"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 43,
+    "fields": {
+      "title": "TAD: Goat Yoga",
+      "description": "Everyone’s favorite TAD is back! Enjoy a relaxing goat yoga session on Davis Field I. Sign-ups available on Garnet Gate.",
+      "popup_description": "Join in on fun and relaxing Goat Yoga at Davis Field!",
+      "latitude": 27.841957231133733,
+      "longitude": -82.71788666886627,
+      "location": "Davis Field I - RHUU Side",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "6PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1214484924"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 44,
+    "fields": {
+      "title": "Last Lecture Series",
+      "description": "Faculty explore personal and impactful topics in a lecture series as if it were their last talk to students.",
+      "popup_description": "Join this special 'last lecture' by USC faculty on life and insight.",
+      "latitude": 33.9985824,
+      "longitude": -81.0292128,
+      "location": "Harper Elliott 320",
+      "admission_cost": "Free",
+      "date": "2025-04-10",
+      "time": "7PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1237836036"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 45,
+    "fields": {
+      "title": "Menopause the Musical 2: Cruising Through 'The Change'",
+      "description": "The hysterical sequel to Menopause The Musical® returns with more high jinks on the high seas. Join the beloved ladies for a fun, music-filled journey through friendship and menopause.",
+      "popup_description": "A hilarious musical journey through menopause and friendship.",
+      "latitude": 33.9956005,
+      "longitude": -81.0341905,
+      "location": "Koger Center Auditorium",
+      "admission_cost": "$23.00 - $74.00",
+      "date": "2025-04-10",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875333"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 46,
+    "fields": {
+      "title": "Pridechella",
+      "description": "Celebrate LGBTQ+ pride at USC with music, performances, and art honoring community, resilience, and progress. Pride never stops!",
+      "popup_description": "Celebrate LGBTQ+ pride with music, art, and performances on Greene Street.",
+      "latitude": 33.99743995543322,
+      "longitude": -81.02558924456677,
+      "location": "RHUU Greene Street - Stage",
+      "admission_cost": "Free",
+      "date": "2025-04-11",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1213856581"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 47,
+    "fields": {
+      "title": "Twelfth Night",
+      "description": "Shakespeare’s classic romantic comedy of mistaken identity and unrequited love. Performed at Drayton Hall Theatre, April 11–18, 2025. Directed by Carolyn Howarth.",
+      "popup_description": "Enjoy Shakespeare’s Twelfth Night, a comic love triangle full of mistaken identities.",
+      "latitude": 32.8715971,
+      "longitude": -80.0778972,
+      "location": "Drayton Hall 141",
+      "admission_cost": "$15 - $22",
+      "date": "2025-04-11",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1170980949"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 49,
+    "fields": {
+      "title": "Culture Collision",
+      "description": "Presented by the Vietnamese Student Association, enjoy a vibrant showcase of Vietnamese culture including traditional and modern performances.",
+      "popup_description": "Celebrate Vietnamese culture with dance and performances at Culture Collision.",
+      "latitude": 33.99694567879909,
+      "longitude": -81.0270998212009,
+      "location": "Russell House Ballroom",
+      "admission_cost": "Free",
+      "date": "2025-04-12",
+      "time": "5PM - 10PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1213653493"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 50,
+    "fields": {
+      "title": "Bored Teachers: The Struggle is Real Tour",
+      "description": "The viral Bored Teachers comedy group brings their relatable and hilarious takes on school life to the Koger Center. PG-13 content.",
+      "popup_description": "Comedy show by Bored Teachers – laughter for educators and fans!",
+      "latitude": 33.99555150125737,
+      "longitude": -81.03423949874264,
+      "location": "Koger Center Auditorium",
+      "admission_cost": "$23.50 - $91.00",
+      "date": "2025-04-12",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875334"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 51,
+    "fields": {
+      "title": "Opera at USC: The Lanny and Sidney Palmer One-Act Opera Series",
+      "description": "Annual opera series featuring 'The Beautiful Bridegroom' and 'Les Malheurs d’Orphée' in tribute to Lanny and Sidney Palmer. Free admission.",
+      "popup_description": "Free one-act operas presented by Opera at USC.",
+      "latitude": 33.9958607,
+      "longitude": -81.0346273,
+      "location": "School of Music 206 Recital Hall",
+      "admission_cost": "Free",
+      "date": "2025-04-12",
+      "time": "7PM - 10PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1247732739"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 55,
+    "fields": {
+      "title": "Ask Me Anything - Recovery Edition!",
+      "description": "Ask us anything about recovery from substance use! Learn what recovery looks like, how to be an ally, and more.",
+      "popup_description": "Stop by Davis Circle and ask anything about recovery support and advocacy.",
+      "latitude": 35.8634992,
+      "longitude": -78.7104613,
+      "location": "RHUU Davis Circle Space 03",
+      "admission_cost": "Free",
+      "date": "2025-04-14",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1241132517"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 56,
+    "fields": {
+      "title": "Truman Fellowship Getting Started Workshop",
+      "description": "Learn about the Truman Scholarship for rising juniors pursuing careers in public service. Overview of the process and how to start your application.",
+      "popup_description": "Explore how to apply for the Truman Scholarship.",
+      "latitude": 33.99863215856544,
+      "longitude": -81.02916304143456,
+      "location": "Harper Elliott 320",
+      "admission_cost": "Free",
+      "date": "2025-04-14",
+      "time": "4PM - 5PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1232703255"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 57,
+    "fields": {
+      "title": "SophoMORE Spring Exploration: Try it Before You Buy It",
+      "description": "Explore career opportunities through job shadowing, informational interviews, co-ops, and more! Hosted by the Career Center and Carolina Experience.",
+      "popup_description": "Learn how to test careers before committing to them.",
+      "latitude": 33.996908587974126,
+      "longitude": -81.02713691202587,
+      "location": "Russell House University Union 304",
+      "admission_cost": "Free",
+      "date": "2025-04-14",
+      "time": "5PM - 6PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1227128355"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 62,
+    "fields": {
+      "title": "The Book of Mormon",
+      "description": "Broadway’s outrageous musical comedy hit comes to Columbia! A nine-time Tony Award-winning satire with standing ovations worldwide.",
+      "popup_description": "Award-winning Broadway hit 'The Book of Mormon' live in Columbia.",
+      "latitude": 33.995512909622256,
+      "longitude": -81.03427809037774,
+      "location": "Koger Center Auditorium",
+      "admission_cost": "$32.00 - $106.00",
+      "date": "2025-04-15",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875335"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 64,
+    "fields": {
+      "title": "Wind Ensemble: “On the Town”",
+      "description": "The USC Wind Ensemble closes out the season with a community concert featuring works by Akiho, Bonds, Gilreath, Bernstein, and Prokofiev. Special performance of 'Leave No Doubt' in memory of USC alumnus Bryan Bone.",
+      "popup_description": "Wind Ensemble community concert with guest conductors and composers.",
+      "latitude": 33.9581413,
+      "longitude": -81.111216,
+      "location": "Lexington School District 2 Performing Arts Center, 3205 Platt Springs Rd, West Columbia, SC",
+      "admission_cost": "Free",
+      "date": "2025-04-15",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1250529423"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 65,
+    "fields": {
+      "title": "Botany Walk on the Historic Horseshoe",
+      "description": "Join staff from the A.C. Moore Herbarium on a guided botany walk exploring the plant life around USC's historic Horseshoe. Meet at the steps of McKissick Museum.",
+      "popup_description": "Explore local plant life during a guided botany walk on the Horseshoe.",
+      "latitude": 33.9987477,
+      "longitude": -81.0269473,
+      "location": "Steps of McKissick Museum, Historic Horseshoe",
+      "admission_cost": "Free",
+      "date": "2025-04-16",
+      "time": "11AM - 12PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1247748597"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 66,
+    "fields": {
+      "title": "Cocky Carnival – A Day Full of Games, Food, and Fun!",
+      "description": "Join us for Cocky Carnival, a spirited end-of-semester celebration with food, entertainment, giveaways, and student resource awareness.",
+      "popup_description": "Celebrate the semester with food, games, and Cocky!",
+      "latitude": 33.996940837130346,
+      "longitude": -81.02710466286965,
+      "location": "Russell House University Union Area",
+      "admission_cost": "Free",
+      "date": "2025-04-16",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1255308195"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 67,
+    "fields": {
+      "title": "Hip Hop Wednesday",
+      "description": "USC's monthly day party on Greene Street featuring music, student organizations, and community engagement. DJ spinning hip-hop hits old and new!",
+      "popup_description": "Join the monthly Hip Hop Wednesday party on Greene Street.",
+      "latitude": 33.99742011729176,
+      "longitude": -81.02560908270824,
+      "location": "RHUU Greene Street",
+      "admission_cost": "Free",
+      "date": "2025-04-16",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1213856582"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 68,
+    "fields": {
+      "title": "Off-Campus Housing Showcase - The Nine",
+      "description": "Looking for off-campus housing? Visit The Nine's information table to explore housing options and get questions answered.",
+      "popup_description": "Find your next home with The Nine at the housing showcase.",
+      "latitude": 27.84198168392389,
+      "longitude": -82.71786221607611,
+      "location": "RHUU Davis Circle Space 03",
+      "admission_cost": "Free",
+      "date": "2025-04-16",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1226257552"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 70,
+    "fields": {
+      "title": "Birdcage",
+      "description": "Attend the Birdcage event for an evening of entertainment and community engagement.",
+      "popup_description": "Enjoy the Birdcage event in the Russell House Ballroom.",
+      "latitude": 33.99680837232893,
+      "longitude": -81.02723712767106,
+      "location": "Russell House Ballroom",
+      "admission_cost": "Free",
+      "date": "2025-04-16",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T21:57:16Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1237408457"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 72,
+    "fields": {
+      "title": "MediaFest!",
+      "description": "Celebrate student media productions with screenings and awards for outstanding work.",
+      "popup_description": "Join us at MediaFest! to honor student media productions.",
+      "latitude": 34.0068542,
+      "longitude": -81.0362645,
+      "location": "Nickelodeon Theater",
+      "admission_cost": "Free and open to the public",
+      "date": "2025-04-16",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T21:57:16Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1232547271"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 73,
+    "fields": {
+      "title": "Broadway in Columbia presents The Book of Mormon",
+      "description": "Enjoy the nine-time Tony Award-winning musical, The Book of Mormon, known for its outrageous comedy.",
+      "popup_description": "Experience the acclaimed musical, The Book of Mormon, at the Koger Center.",
+      "latitude": 33.99566812622944,
+      "longitude": -81.03412287377056,
+      "location": "Koger Center Auditorium",
+      "admission_cost": "$32.00 - $106.00",
+      "date": "2025-04-16",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T21:57:16Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875336"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 75,
+    "fields": {
+      "title": "Adulting 101 Series: Self Defense Workshop",
+      "description": "Participate in a hands-on self-defense workshop with experts from USCPD. Registration is required.",
+      "popup_description": "Learn self-defense techniques in this interactive workshop.",
+      "latitude": 33.99686271098099,
+      "longitude": -81.02718278901901,
+      "location": "Russell House Room 322",
+      "admission_cost": "Free",
+      "date": "2025-04-17",
+      "time": "4PM - 6PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T21:57:16Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1227128356"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 79,
+    "fields": {
+      "title": "First-Gen Mentoring Program Spring Celebration",
+      "description": "Celebrate the end of the semester with lunch, reflections, and recognition of first-gen mentors and mentees.",
+      "popup_description": "End-of-semester celebration for First-Gen Mentoring Program participants.",
+      "latitude": 33.996884355116876,
+      "longitude": -81.02716114488312,
+      "location": "Russell House Room 322",
+      "admission_cost": "Free",
+      "date": "2025-04-18",
+      "time": "12PM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1224798435"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 80,
+    "fields": {
+      "title": "Vista Art Night: Richard Lund",
+      "description": "Art opening and gallery reception featuring textile artist Richard Lund. Hosted at the Koger Center Upstairs Gallery.",
+      "popup_description": "Explore the textile art of Richard Lund at Vista Art Night.",
+      "latitude": 33.99558302084809,
+      "longitude": -81.03420797915192,
+      "location": "Koger Center Upstairs Gallery",
+      "admission_cost": "Free",
+      "date": "2025-04-18",
+      "time": "5PM - 7PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875338"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 81,
+    "fields": {
+      "title": "Cockbuster Movie",
+      "description": "Catch a fun, free screening of a recent blockbuster film at Russell House Theater. A great way to unwind at the end of the week!",
+      "popup_description": "Free movie screening at Russell House Theater.",
+      "latitude": 33.99685217706285,
+      "longitude": -81.02719332293715,
+      "location": "Russell House Theater",
+      "admission_cost": "Free",
+      "date": "2025-04-18",
+      "time": "6PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1214774776"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 82,
+    "fields": {
+      "title": "6th Annual Augusta Baker Lecture",
+      "description": "Celebrate storytelling and literature with the 6th Annual Augusta Baker Lecture at Richland Library Main.",
+      "popup_description": "Join the Augusta Baker Lecture at Richland Library Main.",
+      "latitude": 34.00413169999999,
+      "longitude": -81.0373388,
+      "location": "Richland Library Main, 1431 Assembly St.",
+      "admission_cost": "Free",
+      "date": "2025-04-18",
+      "time": "6PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1256258412"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 84,
+    "fields": {
+      "title": "Arboretum Open House",
+      "description": "Explore the diverse biomes and trails of USC's W. Gordon Belser Arboretum during its monthly Open House.",
+      "popup_description": "Open House at the W. Gordon Belser Arboretum — trails, gardens, and wildlife.",
+      "latitude": 33.994078,
+      "longitude": -80.9844517,
+      "location": "W. Gordon Belser Arboretum, 4080 Bloomwood Rd.",
+      "admission_cost": "Free",
+      "date": "2025-04-20",
+      "time": "1PM - 4PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1178277725"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 88,
+    "fields": {
+      "title": "Earth Day Festival",
+      "description": "Celebrate Earth Day with crafts, games, music, and sustainability resources from campus organizations.",
+      "popup_description": "Celebrate Earth Day on Davis Field with music, games, and sustainability education.",
+      "latitude": 33.996243,
+      "longitude": -81.02813929999999,
+      "location": "Davis Field I - RHUU Side",
+      "admission_cost": "Free",
+      "date": "2025-04-22",
+      "time": "11AM - 2PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1214723690"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 89,
+    "fields": {
+      "title": "First-Gen Education Abroad Workshop Series: Mastering Your Study Abroad Scholarship Application",
+      "description": "This workshop guides students through writing compelling scholarship applications for study abroad programs. Learn how to highlight your unique qualifications, refine your essays, and improve your chances of receiving funding. Sponsored by the Education Abroad Office, First-Gen Center, and First-Gen Living & Learning Community.",
+      "popup_description": "Learn to master your study abroad scholarship application.",
+      "latitude": 34.0003589,
+      "longitude": -81.0233062,
+      "location": "Close-Hipp Building, Room 452",
+      "admission_cost": "Free",
+      "date": "2025-04-22",
+      "time": "12PM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1257894482"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 90,
+    "fields": {
+      "title": "Engagement Starts with You: Strategies to Inspire, Energize, and Connect with Students",
+      "description": "This presentation aims to empower educators with effective strategies to cultivate an engaged and dynamic classroom environment that fosters mutual respect, enthusiasm, and deep learning. Techniques include visual cueing to improve memory retention, storytelling and music-based activities to create an energized atmosphere, and gamification techniques such as badges and competitions to enhance participation and motivation.",
+      "popup_description": "Empower educators with strategies to inspire and connect with students.",
+      "latitude": 33.99510986389504,
+      "longitude": -81.02801883610496,
+      "location": "Thomas Cooper Library, Room L511",
+      "admission_cost": "Free, registration required",
+      "date": "2025-04-23",
+      "time": "10AM - 12PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1259707772"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 91,
+    "fields": {
+      "title": "Drive Down Memory Lane",
+      "description": "Celebrate the Class of 2025 with a parade down Greene Street. Graduating Gamecocks have the unique opportunity to drive down this iconic road. All Gamecocks are welcome to stand along the parade route to celebrate our grads. The event features a parade from 3-4 PM followed by a reception on the Russell House Patio from 4-5 PM.",
+      "popup_description": "Parade celebrating the Class of 2025 down Greene Street.",
+      "latitude": 33.9937575,
+      "longitude": -81.0299186,
+      "location": "Greene Street, University of South Carolina",
+      "admission_cost": "Free",
+      "date": "2025-04-23",
+      "time": "3PM - 5PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1214484925"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 93,
+    "fields": {
+      "title": "Buchheit Lecture with Paul Finebaum",
+      "description": "Join us for the Buchheit Lecture featuring Paul Finebaum, SEC Network and ESPN radio host, and New York Times bestselling author.",
+      "popup_description": "Lecture by Paul Finebaum, ESPN radio host and author.",
+      "latitude": 33.99461181447177,
+      "longitude": -81.03334578552823,
+      "location": "Darla Moore School of Business 101 - Johnson Performance Hall",
+      "admission_cost": "Free",
+      "date": "2025-04-23",
+      "time": "6PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1241025221"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 95,
+    "fields": {
+      "title": "Do's and Donuts of Recovery Allyship",
+      "description": "Stop by Gamecock Recovery's table to learn about supporting a recovery-oriented campus here at USC and grab a free donut!",
+      "popup_description": "Learn about supporting a recovery-oriented campus and enjoy a free donut.",
+      "latitude": 27.842066585533562,
+      "longitude": -82.71777731446643,
+      "location": "RHUU Davis Circle Space 03",
+      "admission_cost": "Free",
+      "date": "2025-04-24",
+      "time": "10AM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1241132518"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 97,
+    "fields": {
+      "title": "Discover USC 2025",
+      "description": "Discover USC is the university's premier annual showcase of research, scholarship, leadership, and creative projects by students and scholars across the USC System. Open to the public at the Columbia Metropolitan Convention Center.",
+      "popup_description": "Annual showcase of USC research and creative work.",
+      "latitude": 33.9976612,
+      "longitude": -81.03821239999999,
+      "location": "Columbia Metropolitan Convention Center",
+      "admission_cost": "Free",
+      "date": "2025-04-25",
+      "time": "8AM - 3PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1218637879"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 98,
+    "fields": {
+      "title": "AAAS End of the Year Cookout",
+      "description": "Join the AAAS organization for an end-of-year celebration on Greene Street with food, drinks, music, and recognition of student achievements.",
+      "popup_description": "Celebrate the end of the year with AAAS on Greene Street.",
+      "latitude": 53.763201,
+      "longitude": -2.70309,
+      "location": "RHUU Greene Street, Greene Street Preston Side, Greene Street Petigru Side",
+      "admission_cost": "Free",
+      "date": "2025-04-25",
+      "time": "5PM - 8PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1214484926"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 100,
+    "fields": {
+      "title": "Student Choreography Showcase",
+      "description": "End the season with performances by talented student choreographers presenting original works they've developed over the semester.",
+      "popup_description": "Showcase of original works by student choreographers.",
+      "latitude": 32.87169466860683,
+      "longitude": -80.07779963139318,
+      "location": "Drayton Hall 141",
+      "admission_cost": "$15 - $22",
+      "date": "2025-04-26",
+      "time": "2PM - 4PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1170980957"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 101,
+    "fields": {
+      "title": "South Carolina Philharmonic presents Fantastique",
+      "description": "Experience a night of vivid musical storytelling with Ravel’s 'Alborada del gracioso,' the world premiere of Andy Akiho’s Cello Concerto, and Berlioz’s 'Symphonie Fantastique'. Featuring cellist Jeffrey Zeigler and composer Andy Akiho in attendance.",
+      "popup_description": "SC Philharmonic's finale concert featuring Fantastique.",
+      "latitude": 33.99552652059494,
+      "longitude": -81.03426447940505,
+      "location": "Koger Center Auditorium",
+      "admission_cost": "$12.50 - $74.00",
+      "date": "2025-04-26",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875339"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 103,
+    "fields": {
+      "title": "GLD Cording Ceremony",
+      "description": "The Graduation with Leadership Distinction (GLD) ceremony honors students earning GLD in Spring 2025 and features key speakers and alumni award presentations.",
+      "popup_description": "Spring 2025 GLD honor cord ceremony.",
+      "latitude": 33.99681287036868,
+      "longitude": -81.02723262963131,
+      "location": "Russell House Ballroom",
+      "admission_cost": "Free",
+      "date": "2025-04-28",
+      "time": "5PM - 6PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-23T23:57:47.686000Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1213770384"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 106,
+    "fields": {
+      "title": "Broadway in Columbia presents Les Misérables",
+      "description": "Experience the acclaimed production of the Tony Award-winning musical Les Misérables, featuring unforgettable songs like “I Dreamed a Dream” and “One Day More.”",
+      "popup_description": "Broadway in Columbia presents Les Misérables at the Koger Center.",
+      "latitude": 33.9956492425977,
+      "longitude": -81.0341417574023,
+      "location": "Koger Center Auditorium",
+      "admission_cost": "$26.00 - $126.00",
+      "date": "2025-04-29",
+      "time": "7PM - 9PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-24T02:22:49.221224Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1253875340"
+    }
+  },
+  {
+    "model": "mapapp.event",
+    "pk": 107,
+    "fields": {
+      "title": "USC Career Center's 8th Annual Internship Forum",
+      "description": "Join a cross-campus conversation on internship programs and best practices for supporting experiential learning opportunities. Open to USC Columbia and system faculty/staff.",
+      "popup_description": "USC Career Center hosts its 8th Annual Internship Forum.",
+      "latitude": 33.9944968,
+      "longitude": -81.0278211,
+      "location": "Hollings Special Collections Library Program Room",
+      "admission_cost": "Free",
+      "date": "2025-04-30",
+      "time": "8AM - 1PM",
+      "tags": [],
+      "created_by": 1,
+      "created_at": "2025-03-24T02:22:49.221224Z",
+      "link": "https://www.sc.edu/calendar/uofsc/index.php?trumbaEmbed=view%3Devent%26eventid%3D1250883395"
+    }
+  }
+]

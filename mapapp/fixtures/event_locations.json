@@ -1,0 +1,398 @@
+[
+    {
+        "model": "mapapp.event",
+        "pk": 1,
+        "fields": {
+            "name": "Russell House",
+            "latitude": 33.99709776802454,
+            "longitude": -81.02728628836498
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 2,
+        "fields": {
+            "name": "Strom Thurmond Fitness Center",
+            "latitude": 33.99174635560442,
+            "longitude": -81.03195732283224
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 3,
+        "fields": {
+            "name": "Blatt P.E. Center",
+            "latitude": 33.99261223761799,
+            "longitude": -81.02563102974256
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 4,
+        "fields": {
+            "name": "Thomas Cooper Library",
+            "latitude": 33.99515023091337,
+            "longitude": -81.02805895142959
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 5,
+        "fields": {
+            "name": "Horseshoe",
+            "latitude": 33.99814527159483,
+            "longitude": -81.02883479669194
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 6,
+        "fields": {
+            "name": "Office of Financial Aid",
+            "latitude": 33.9931039249666,
+            "longitude": -81.02820075033262
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 7,
+        "fields": {
+            "name": "Colonial Life Arena",
+            "latitude": 33.99504522335814,
+            "longitude": -81.03696868806252
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 8,
+        "fields": {
+            "name": "Koger Center for the Arts",
+            "latitude": 33.995563930430926,
+            "longitude": -81.03439432438388
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 9,
+        "fields": {
+            "name": "Longstreet Theater",
+            "latitude": 33.995924233647656,
+            "longitude": -81.02941848410472
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 10,
+        "fields": {
+            "name": "Swearingen Engineering Center",
+            "latitude": 33.9897876461254,
+            "longitude": -81.02918749589338
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 11,
+        "fields": {
+            "name": "Gambrell Hall",
+            "latitude": 33.99904311328253,
+            "longitude": -81.02379943074777
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 12,
+        "fields": {
+            "name": "Anne Frank Center",
+            "latitude": 34.00032211415563,
+            "longitude": -81.02256934962018
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 13,
+        "fields": {
+            "name": "Capstone House",
+            "latitude": 34.000685258643756,
+            "longitude": -81.0216656461673
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 14,
+        "fields": {
+            "name": "Honors Residence Hall",
+            "latitude": 33.994108730767685,
+            "longitude": -81.02939856730238
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 15,
+        "fields": {
+            "name": "McBryde Quad",
+            "latitude": 33.99418659153662,
+            "longitude": -81.02762365710666
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 16,
+        "fields": {
+            "name": "Green Quad",
+            "latitude": 33.99166278091353,
+            "longitude": -81.02836786489733
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 17,
+        "fields": {
+            "name": "East Quad",
+            "latitude": 33.993865382583515,
+            "longitude": -81.02608133477021
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 18,
+        "fields": {
+            "name": "Patterson Hall",
+            "latitude": 33.996184857510926,
+            "longitude": -81.02508520945878
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 19,
+        "fields": {
+            "name": "South Tower",
+            "latitude": 33.99566942411467,
+            "longitude": -81.02510640361483
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 20,
+        "fields": {
+            "name": "Women's Quad",
+            "latitude": 33.99716178559076,
+            "longitude": -81.02537497334653
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 21,
+        "fields": {
+            "name": "Greek Village",
+            "latitude": 33.99029509285906,
+            "longitude": -81.0352306165497
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 22,
+        "fields": {
+            "name": "650 Lincoln",
+            "latitude": 33.992370650589386,
+            "longitude": -81.03484261774057
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 23,
+        "fields": {
+            "name": "Russell House",
+            "latitude": 33.99709776802454,
+            "longitude": -81.02728628836498
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 24,
+        "fields": {
+            "name": "Strom Thurmond Fitness Center",
+            "latitude": 33.99174635560442,
+            "longitude": -81.03195732283224
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 25,
+        "fields": {
+            "name": "Blatt P.E. Center",
+            "latitude": 33.99261223761799,
+            "longitude": -81.02563102974256
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 26,
+        "fields": {
+            "name": "Thomas Cooper Library",
+            "latitude": 33.99515023091337,
+            "longitude": -81.02805895142959
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 27,
+        "fields": {
+            "name": "Horseshoe",
+            "latitude": 33.99814527159483,
+            "longitude": -81.02883479669194
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 28,
+        "fields": {
+            "name": "Office of Financial Aid",
+            "latitude": 33.9931039249666,
+            "longitude": -81.02820075033262
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 29,
+        "fields": {
+            "name": "Colonial Life Arena",
+            "latitude": 33.99504522335814,
+            "longitude": -81.03696868806252
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 30,
+        "fields": {
+            "name": "Koger Center for the Arts",
+            "latitude": 33.995563930430926,
+            "longitude": -81.03439432438388
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 31,
+        "fields": {
+            "name": "Longstreet Theater",
+            "latitude": 33.995924233647656,
+            "longitude": -81.02941848410472
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 32,
+        "fields": {
+            "name": "Swearingen Engineering Center",
+            "latitude": 33.9897876461254,
+            "longitude": -81.02918749589338
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 33,
+        "fields": {
+            "name": "Gambrell Hall",
+            "latitude": 33.99904311328253,
+            "longitude": -81.02379943074777
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 34,
+        "fields": {
+            "name": "Anne Frank Center",
+            "latitude": 34.00032211415563,
+            "longitude": -81.02256934962018
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 35,
+        "fields": {
+            "name": "Capstone House",
+            "latitude": 34.000685258643756,
+            "longitude": -81.0216656461673
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 36,
+        "fields": {
+            "name": "Honors Residence Hall",
+            "latitude": 33.994108730767685,
+            "longitude": -81.02939856730238
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 37,
+        "fields": {
+            "name": "McBryde Quad",
+            "latitude": 33.99418659153662,
+            "longitude": -81.02762365710666
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 38,
+        "fields": {
+            "name": "Green Quad",
+            "latitude": 33.99166278091353,
+            "longitude": -81.02836786489733
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 39,
+        "fields": {
+            "name": "East Quad",
+            "latitude": 33.993865382583515,
+            "longitude": -81.02608133477021
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 40,
+        "fields": {
+            "name": "Patterson Hall",
+            "latitude": 33.996184857510926,
+            "longitude": -81.02508520945878
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 41,
+        "fields": {
+            "name": "South Tower",
+            "latitude": 33.99566942411467,
+            "longitude": -81.02510640361483
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 42,
+        "fields": {
+            "name": "Women's Quad",
+            "latitude": 33.99716178559076,
+            "longitude": -81.02537497334653
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 43,
+        "fields": {
+            "name": "Greek Village",
+            "latitude": 33.99029509285906,
+            "longitude": -81.0352306165497
+        }
+    },
+    {
+        "model": "mapapp.event",
+        "pk": 44,
+        "fields": {
+            "name": "650 Lincoln",
+            "latitude": 33.992370650589386,
+            "longitude": -81.03484261774057
+        }
+    }
+]

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load static %}
+{% load form_filters %}
+
+{% block title %}Map - Waddle{% endblock title %}
+
+{% block extra_css %}
+<!-- External CSS Libraries -->
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+<link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<link href="{% static 'mapapp/css/map.css' %}" rel="stylesheet" />
+<link rel="stylesheet" href="{% static 'users/css/account-popup.css' %}">
+{% endblock extra_css %}
+
+{% block navbar %}
+{% include "mapapp/includes/_navbar.html" %}
+{% endblock navbar %}
+
+{% block content %}
+<div class="navbar-offset"></div>
+<div id="map"></div>
+<div id="pulse-overlay"></div>
+<div class="row main-row">
+    {% include "mapapp/includes/_sidebar_right.html" %}
+</div>
+<!-- Move LEFT SIDEBAR BELOW to allow proper mobile stacking -->
+{% include "mapapp/includes/_sidebar_left.html" %}
+<div class="mini-submenu mini-submenu-left pull-left">
+  <i class="fa fa-list-alt"></i>
+</div>
+{% endblock content %}
+
+{% block scripts %}
+{% include "mapapp/includes/_scripts.html" %}
+{% endblock scripts %}

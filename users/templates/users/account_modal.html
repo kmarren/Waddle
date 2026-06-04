@@ -1,0 +1,162 @@
+{% load static %}
+
+<!-- === ACCOUNT MODAL HTML === -->
+<!-- Modal container for user account and profile management -->
+<div id="account-modal" class="account-popup">
+  <div class="account-content">
+    <ul class="nav nav-tabs">
+      <li class="active">
+        <a href="#profile-tab" data-toggle="tab">User Profile</a>
+      </li>
+      <li>
+        <a href="#account-tab" data-toggle="tab">User Account</a>
+      </li>
+    </ul>
+    <div class="tab-content" style="margin-top: 1em;">
+      <!-- === PROFILE TAB === -->
+      <!-- Profile tab: allows users to manage interests and view saved events -->
+      <div id="profile-tab" class="tab-pane fade in active">
+        <h3>Interests</h3>
+        <form id="interests-form">
+          {% csrf_token %}
+          <select id="interests-select"
+                  name="tags"
+                  multiple="multiple"
+                  style="width: 100%;">
+            {% for tag in tags %}
+              <option value="{{ tag.id }}" {% if tag in user_tags %}selected{% endif %}>{{ tag.tag }}</option>
+            {% endfor %}
+          </select>
+        </form>
+        <p class="text-center mt-2">
+          <a href="#" class="launch-onboarding">🧠 Take the interest quiz instead</a>
+        </p>
+        <h3 style="margin-top: 2em;">Saved Events</h3>
+        <!-- Scrollable container for user's saved events -->
+        <div class="saved-events-container"
+             style="max-height: 200px;
+                    overflow-y: auto;
+                    border: 1px solid #ddd;
+                    padding: 0.5em;">
+          <ul id="saved-events-list"
+              style="list-style: none;
+                     padding: 0;
+                     margin: 0;">
+            {% for event in saved_events %}
+              <li class="saved-event-item"
+                  data-event-id="{{ event.id }}"
+                  style="display: flex;
+                         justify-content: space-between;
+                         align-items: center;
+                         padding: 0.3em 0;">
+                <a href="#" class="jump-to-event" data-event-id="{{ event.id }}">{{ event.title }}</a>
+                <button class="unsave-btn btn btn-sm btn-link text-danger"
+                        data-id="{{ event.id }}"
+                        title="Unsave"
+                        style="font-size: 1.2em;
+                               padding: 0;">✖</button>
+              </li>
+            {% empty %}
+              <li>No events saved.</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+      <!-- === ACCOUNT TAB === -->
+      <!-- Account tab: display user info and settings options -->
+      <div id="account-tab" class="tab-pane fade">
+        <div class="user-info-box text-center" style="margin-bottom: 1.5em;">
+          <p>
+            <strong>Username:</strong> {{ user.username }}
+          </p>
+          <p>
+            <strong>Email:</strong> {{ user.email }}
+          </p>
+          {% if user.is_superuser %}
+            <p class="text-success">
+              <strong>Status:</strong> Admin
+            </p>
+          {% else %}
+            <p>
+              <strong>Status:</strong> Regular User
+            </p>
+          {% endif %}
+        </div>
+        <div id="account-info-section">
+          <h3>Account Settings</h3>
+          <!-- Form to trigger password reset -->
+          <form id="trigger-password-change">
+            <button type="submit" class="btn btn-warning" style="margin-bottom: 5px;">Reset Password</button>
+          </form>
+          <form method="POST" action="{% url 'delete_account' %}">
+            {% csrf_token %}
+            <button type="submit"
+                    class="btn btn-danger"
+                    onclick="return confirm('Are you sure? This cannot be undone.')">Delete Account</button>
+          </form>
+        </div>
+        <!-- Password Change Form (initially hidden) -->
+        <!-- Form that allows users to change their password -->
+        <div id="password-change-form" style="display: none;">
+          <h4>Change Password</h4>
+          <!-- Password change alerts -->
+          <div id="password-change-alert" class="fade-in" style="display: none;"></div>
+
+          <form id="password-change-ajax">
+            {% csrf_token %}
+            <div class="form-group">
+              <label for="old_password">Current Password</label>
+              <input type="password" name="old_password" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="new_password1">New Password</label>
+              <input type="password" name="new_password1" class="form-control" required>
+              <div id="account-password-strength" class="fade-in">
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="new_password2">Confirm New Password</label>
+              <input type="password" name="new_password2" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Submit</button>
+          </form>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top: 1em;">
+        <!-- Button to close the account modal -->
+        <button id="close-account-popup" class="btn btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+/* Style for Select2 interest tags, had to put here due to DOM constrain*/
+/* Custom styles for the interest tags displayed with Select2 */
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background-color: #B94029;
+    border-color: #B94029;
+    color: white;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+/* Make the 'x' icon inside the tag bubbles white */
+.select2-selection__choice__remove {
+    color: white !important;
+    background-color: #B94029;
+    font-weight: bold;
+    margin-right: 4px;
+}
+
+/* Prevent the 'x' icon from changing color on hover */
+.select2-selection__choice__remove:hover,
+.select2-selection__choice__remove:focus {
+    color: #f8d7da !important;
+    /* Example: soft red, or match your theme */
+    background-color: #B94029 !important;
+    /* Maintain bubble color */
+    text-decoration: none;
+    cursor: pointer;
+}
+</style>

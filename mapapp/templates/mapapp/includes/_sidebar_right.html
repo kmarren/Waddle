@@ -1,0 +1,123 @@
+{% load static %}
+{% load form_filters %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'mapapp/css/map.css' %}">
+{% endblock extra_css %}
+
+<!-- Right Sidebar -->
+<div class="sidebar sidebar-right collapsed"> <!-- <-- Add "collapsed" here -->
+    <div class="panel-group sidebar-body">
+        <div class="panel panel-default">
+
+            <!-- Top button: toggles open form -->
+            <div class="panel-heading text-center" style="padding: 10px;">
+                <button type="button" class="btn btn-primary btn-block" id="toggle-create-form">
+                    + Create New Event
+                </button>
+            </div>
+
+            <!-- Form Body (collapsed on page load) -->
+            <div class="panel-body" style="display: none;">
+                <form method="post" action="{% url 'map' %}" id="event-form">
+                    {% csrf_token %}
+                    <input type="hidden" name="event_id" id="id_event_id">
+
+                    <div class="form-group">
+                        <label for="id_title">Title</label>
+                        {{ form.title|add_class:"form-control" }}
+                        <small class="char-count text-muted" data-max="50">0 / 50</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_popup_description">Popup Description</label>
+                        {{ form.popup_description|add_class:"form-control" }}
+                        <small class="char-count text-muted" data-max="140">0 / 140</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_date">Date</label>
+                        <input type="date" name="date" id="id_date" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_time">Time</label>
+                        {{ form.time|add_class:"form-control" }}
+                        <small class="char-count text-muted" data-max="20">0 / 20</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_location">Location</label>
+                        {{ form.location|add_class:"form-control" }}
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_admission_cost">Admission Cost</label>
+                        {{ form.admission_cost|add_class:"form-control" }}
+                        <small class="char-count text-muted" data-max="20">0 / 20</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_link">Event Link</label>
+                        {{ form.link|add_class:"form-control" }}
+                        <small class="form-text text-muted">
+                            A separate webpage of your choosing that has more info on your event.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_image_url">Image URL</label>
+                        {{ form.image_url|add_class:"form-control" }}
+                        <small class="form-text text-muted">
+                            Use "Copy Image Address" from any web image. We recommend social media images like
+                            Instagram.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="id_tags">Tags</label>
+                        {{ form.tags|add_class:"form-control" }}
+                    </div>
+
+                    <!-- Dynamic Button: Create / Edit -->
+                    <button type="submit" class="btn btn-primary btn-block" id="submit-event-button">Create</button>
+
+                    <!-- Close button at bottom -->
+                    <div class="text-center-mt-2">
+                        <span id="close-form" class="discard-button" style="cursor:pointer;">
+                            <i class="fa fa-chevron-right"></i> Discard Changes
+                        </span>
+                    </div>
+
+                    <!-- Hidden by default - toast will replace this -->
+                    <div id="form-errors" style="display: none;"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Style ONLY for tags inside the right sidebar */
+    .sidebar-right .select2-container--default .select2-selection--multiple .select2-selection__choice {
+      background-color: #B94029;
+      border-color: #B94029;
+      color: #fff;
+      font-weight: 500;
+      font-size: 0.9em;
+      text-align: center;
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      max-width: fit-content;
+      white-space: nowrap;
+      margin-right: 4px;
+      margin-top: 4px;
+    }
+    
+    /* Remove the "x" icon inside tag bubbles */
+    .sidebar-right .select2-selection__choice__remove {
+      display: none !important;
+    }
+    </style>
+    

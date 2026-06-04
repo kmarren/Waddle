@@ -1,0 +1,129 @@
+/* --- Navbar --- */
+.navbar {
+    /* Fixed position at the top of the viewport */
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black */
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.navbar-brand {
+    /* Brand section with icon and/or text */
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.navbar-brand:visited,
+.navbar-brand:active,
+.navbar-brand:focus {
+    /* Ensures brand link remains white even after interaction */
+    color: white !important;
+}
+
+.navbar a,
+.logout-button,
+.account-button {
+    /* Shared styles for nav links and buttons */
+    color: #fff;
+    background: transparent;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.navbar a:hover,
+.logout-button:hover,
+.account-button:hover {
+    /* Hover effect for nav links and buttons */
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+/* --- Custom White Navbar (Top) --- */
+.custom-navbar {
+    /* White version of the navbar with shadow */
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+    height: 48px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.navbar-left,
+.navbar-right {
+    /* Container for left and right navbar content */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rooster-icon {
+    /* Logo/icon styling with flipped image */
+    height: 32px;
+    transform: scaleX(-1); /* Horizontally flipped */
+}
+
+.navbar-title {
+    /* Page or brand title with fade-in effect */
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    opacity: 0;
+    animation: fadeInText 1.2s ease forwards;
+    animation-delay: 0.3s;
+    line-height: 1;
+}
+
+@keyframes fadeInText {
+    /* Animation for fading and sliding title into view */
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Buttons --- */
+.styled-btn {
+    /* Base style for reusable button component */
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 6px 14px;
+    background-color: #f4f4f4;
+    border: 1px solid #ccc;
+    color: #333;
+    border-radius: 6px;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.styled-btn:hover {
+    /* Hover effect for buttons */
+    background-color: #e9e9e9;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-decoration: none;
+}

@@ -1,0 +1,394 @@
+/* === Mobile Layout: Compact Bottom Sidebar with Fixed Filters === */
+@media (max-width: 768px) {
+
+  /* === Map Layout === */
+  #map {
+    position: absolute;
+    top: 50px;              /* Below navbar */
+    left: 0;
+    right: 0;
+    bottom: 130px;          /* Above bottom sidebar */
+    z-index: 35;
+  }
+
+  /* === Navbar === */
+  .custom-navbar {
+    height: 50px;           /* Fixed navbar height */
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Align items left */
+    gap: 10px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .rooster-icon {
+    height: 26px;           /* Logo height */
+  }
+
+  .navbar-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    line-height: 1;
+    margin: 0;
+    white-space: nowrap;    /* Prevent wrapping */
+  }
+
+  .styled-btn {
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    white-space: nowrap;
+  }
+
+  .custom-navbar form {
+    margin: 0;              /* Reset margin */
+  }
+
+  .custom-navbar * {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;  /* Prevent text overflow */
+  }
+
+  /* === Sidebar Right: Top-fixed Filter/Panel Section === */
+  .sidebar-right {
+    position: fixed;
+    top: 50px;              /* Below navbar */
+    bottom: 130px;          /* Above bottom bar */
+    right: 0;
+    left: 0;
+    width: 100% !important;
+    z-index: 1001;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding: 0;
+    align-items: center;    /* Center inner panel */
+  }
+
+  .sidebar-right .panel {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    max-width: 400px;        /* Match desktop width */
+    background-color: #fff;
+  }
+
+  .sidebar-right .panel-body {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 16px;
+    padding-bottom: 160px;  /* Space for collapse button */
+    box-sizing: border-box;
+  }
+
+  .sidebar-right .panel-heading {
+    position: sticky;
+    bottom: 0;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+    z-index: 5;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .sidebar-right .panel-heading button#toggle-create-form {
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+  }
+
+  .sidebar-right .panel-heading button#toggle-create-form:hover {
+    background-color: #0056b3;
+  }
+
+  /* === Sidebar Left: Bottom-fixed Event Explorer === */
+  .sidebar-left {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0;
+    right: 0;
+    height: 130px;
+    width: 100%;
+    z-index: 1001;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0.5em 0.75em;
+    box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.08);
+    overflow: visible !important;
+  }
+
+  .sidebar-left .panel,
+  .sidebar-left .panel-body {
+    all: unset;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    gap: 0px;
+    overflow: visible !important;
+  }
+
+  .sidebar-left .panel-heading {
+    display: none; /* Hide on mobile */
+  }
+
+  /* === Filter Toolbar (Compact) === */
+  .sidebar-left .filter-toolbar {
+    font-size: 0.75rem;
+    display: flex !important;
+    flex-direction: column;
+    gap: 4px;
+    flex: 0 0 90px;         /* Narrow width */
+    position: relative;
+    z-index: 10;
+    overflow: visible !important;
+  }
+
+  .sidebar-left .filter-toolbar input,
+  .sidebar-left .filter-toolbar select {
+    font-size: 1rem;
+    padding: 2px 4px;
+  }
+
+  .sidebar-left .filter-toolbar .btn-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+  }
+
+  .sidebar-left .filter-toolbar .date-btn {
+    font-size: 0.85rem;
+    padding: 6px 4px;
+  }
+
+  .sidebar-left .filter-toolbar #clear-filters {
+    font-size: 0.9rem !important;
+    padding: 4px 6px;
+    line-height: 1.2;
+    grid-column: span 2;   /* Stretch across full row */
+    text-align: center;
+  }
+
+  /* === Event Card List === */
+  #explore-event-list {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: 100%;
+    flex-grow: 1;
+    padding-left: 8px;
+    padding-right: 8px;
+
+    scrollbar-width: none;         /* Firefox */
+    -ms-overflow-style: none;      /* IE/Edge */
+  }
+
+  #explore-event-list::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+  }
+
+  .sidebar-left .event-card {
+    min-width: 160px;
+    max-width: 160px;
+    height: 100%;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    flex-shrink: 0;
+    overflow: hidden;
+  }
+
+  .sidebar-left .event-card p {
+    margin: 0 0 4px 0;
+    font-size: 0.9rem;
+    line-height: 1.2;
+    word-wrap: break-word;
+    white-space: normal;
+  }
+
+  .sidebar-left .event-card .location,
+  .sidebar-left .event-card .category {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+  }
+
+  .sidebar-left .event-card h5 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  .sidebar-left .event-card small {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+  }
+
+  .sidebar-left .event-card .text-right {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: auto;
+  }
+
+  .sidebar-left .event-card .event-card-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    padding-bottom: 12px;
+  }
+
+  /* === Highlighted Event Card === */
+  .sidebar-left .event-card.highlighted {
+    border: 2px solid #007bff;
+    background-color: #f0f8ff;
+  }
+
+  .sidebar-left .viewing-badge {
+    position: absolute;
+    bottom: 4px;
+    right: 6px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 0.65rem;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+
+  /* === Select2 Plugin Fixes === */
+  .select2-container--default .select2-selection--single {
+    height: auto;
+    padding: 2px 4px;
+    font-size: 1rem;
+  }
+
+  .select2-container--default .select2-results__option {
+    font-size: 1rem;
+    padding: 6px 10px;
+  }
+
+  .select2-dropdown {
+    border: 1px solid #ccc;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.15);
+    font-size: 1rem;
+    z-index: 2000;
+  }
+
+  /* === Popup Layout (Map Marker) === */
+  .mapboxgl-popup {
+    max-width: 95vw !important;
+    z-index: 10000;
+  }
+
+  .mapboxgl-popup-content {
+    font-size: 1.1rem !important;
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 0 !important;
+  }
+
+  .popup-inner-side-layout {
+    font-size: 1.1rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px;
+    font-size: 1rem;
+    max-width: 100%;
+  }
+
+  .popup-inner-side-layout .popup-content {
+    font-size: 1.1rem !important;
+    flex: 1;
+    max-width: 60%;
+    word-break: break-word;
+  }
+
+  .popup-image-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    max-width: 40%;
+    height: 100%;
+  }
+
+  .popup-image-side img {
+    width: 100px;
+    max-height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    display: block;
+  }
+
+  .popup-inner-side-layout .event-popup-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+    margin-bottom: 0;
+  }
+
+  .popup-inner-side-layout .event-popup-buttons .btn {
+    flex: 1;
+    line-height: 1.1;
+    font-size: 1rem;
+    padding: 6px 8px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  /* === Hide explore card buttons on mobile === */
+  .sidebar-left .event-card .text-right {
+    display: none;
+  }
+
+  /* === Larger form fields for touch input === */
+  .sidebar-left .filter-toolbar input[type="text"] {
+    height: 36px;
+    padding: 6px 10px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .sidebar-left .filter-toolbar select {
+    height: 36px;
+    padding: 6px 10px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,59 @@
+[
+    {
+      "model": "tagapp.tags",
+      "pk": 1,
+      "fields": {
+        "tag": "Live Music & Performance"
+      }
+    },
+    {
+      "model": "tagapp.tags",
+      "pk": 2,
+      "fields": {
+        "tag": "Art & Culture"
+      }
+    },
+    {
+      "model": "tagapp.tags",
+      "pk": 3,
+      "fields": {
+        "tag": "Career & Professional Growth"
+      }
+    },
+    {
+      "model": "tagapp.tags",
+      "pk": 4,
+      "fields": {
+        "tag": "Health & Wellness"
+      }
+    },
+    {
+      "model": "tagapp.tags",
+      "pk": 5,
+      "fields": {
+        "tag": "Lectures & Speeches"
+      }
+    },
+    {
+      "model": "tagapp.tags",
+      "pk": 6,
+      "fields": {
+        "tag": "Social & Community"
+      }
+    },
+    {
+      "model": "tagapp.tags",
+      "pk": 7,
+      "fields": {
+        "tag": "Food & Drink"
+      }
+    },
+    {
+      "model": "tagapp.tags",
+      "pk": 8,
+      "fields": {
+        "tag": "Miscellaneous"
+      }
+    }
+  ]
+  

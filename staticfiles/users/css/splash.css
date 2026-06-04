@@ -1,0 +1,205 @@
+/* === GLOBAL STYLES === */
+body {
+  font-family: 'Inter', sans-serif !important;
+  background-color: #f7f3f2 !important; 
+  color: #333 !important;
+  scroll-behavior: smooth !important;
+}
+
+a {
+  color: #951D1D;
+}
+
+a:hover {
+  color: #7a1616;
+}
+
+/* === HERO SECTION === */
+.hero {
+  background-color: #eae5e3;
+  padding: 80px 20px;
+  text-align: left;
+  color: #111; /* Ensure black text */
+}
+
+.hero-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  font-size: 3em;
+  font-weight: 300;
+  color: #111; /* Black text */
+}
+
+.inline-logo {
+  height: 55px;
+  transform: scaleX(-1); /* Optional flip effect */
+}
+
+/* Hero paragraph text */
+.hero p {
+  font-size: 1.25em;
+  margin-top: 20px;
+  color: #111;
+}
+
+/* Hero call-to-action button */
+.hero .btn-danger {
+  margin-top: 25px;
+  font-size: 1.25em;
+  padding: 14px 28px;
+  background-color: #951D1D;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.hero .btn-danger:hover {
+  background-color: #7a1616;
+}
+
+/* Hero image */
+.hero-img {
+  margin-top: 50px;
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2); /* Match feature image */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-img:hover {
+  transform: scale(1.01); /* Use same scale as feature image */
+}
+
+/* === FEATURE SECTION === */
+.section-red {
+  background-color: #951D1D;
+  color: white;
+  padding: 60px 20px;
+}
+
+.section-red h2 {
+  font-weight: 300;
+}
+
+/* Feature bubble cards */
+.feature-card {
+  background-color: #d9d1d1;
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+  color: #111;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  color: #951D1D;
+}
+
+/* Spacing between feature images and cards */
+.feature-image-grid {
+  margin-top: 60px;
+}
+
+.feature-image-grid img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.feature-image-grid img:hover {
+  transform: scale(1.01);
+}
+
+/* === TEAM SECTION === */
+.team-section {
+  background-color: #1c1c26;
+  color: white;
+  padding: 60px 20px;
+}
+
+.team-box {
+  background-color: #c0c0c0;
+  color: #111;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.team-box h4 {
+  margin-top: 0;
+}
+
+/* === INFO SECTION === */
+.info-section {
+  background-color: #f7f3f2;
+  padding: 60px 20px;
+  color: #222;
+}
+
+/* === FOOTER === */
+.footer {
+  background-color: #1c1c26;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* === ANIMATIONS === */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.try-now-btn {
+  margin-top: 20px;
+  font-size: 1.2em;
+  padding: 14px 30px;
+  background-color: #951D1D;
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
+
+/* Wrap images in rows with spacing */
+.feature-image-grid .row {
+  margin-bottom: 25px;
+}
+
+/* Adjust layout for small screens */
+@media (max-width: 767px) {
+  .feature-image-grid .row {
+    margin-bottom: 25px;
+  }
+
+  .feature-image-grid .col-sm-6 {
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .feature-image-grid img {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}

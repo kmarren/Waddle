@@ -1,0 +1,16 @@
+/* --- Reset and Layout --- */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: inherit;
+}
+
+/* For muted fonts in forms */
+.form-text.text-muted {
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin-top: 4px;
+}

@@ -1,0 +1,169 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Waddle - UofSC Events</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Font -- -->
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap">
+    <!-- Bootstrap 3 -->
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'users/css/splash.css' %}">
+  </head>
+  <body>
+    <!-- HERO SECTION -->
+    <div class="hero fade-in">
+      <div class="container text-center">
+        <h1 class="hero-title">
+          <img src="{% static 'images/rooster.png' %}"
+               class="inline-logo"
+               alt="Waddle Logo">
+          Discover UofSC Events with Waddle
+        </h1>
+        <p class="hero-desc">
+          UofSC's old event platform was clunky — no visuals, no map, and no way for students to post events.
+        </p>
+        <p class="hero-desc">Waddle makes it modern, map-based, and open to everyone.</p>
+        <a href="{% url 'login' %}" class="btn try-now-btn">Try Now</a>
+        <img src="{% static 'users/images/splash/overview.png' %}"
+             alt="Campus Life"
+             class="img-responsive hero-img">
+      </div>
+    </div>
+    <!-- FEATURE CARDS -->
+    <div class="section-red fade-in">
+      <div class="container text-center">
+        <h2>Your All-Access Pass to Campus Life</h2>
+        <p class="lead">Waddle streamlines your UofSC event experience like never before.</p>
+        <div class="row feature-bubbles" style="margin-bottom: 50px;">
+          <div class="col-sm-4">
+            <div class="feature-card">
+              <div class="feature-icon glyphicon glyphicon-map-marker"></div>
+              <h4>Map-Based Browsing</h4>
+              <p>See events pinned to campus buildings — it's all spatial and intuitive.</p>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="feature-card">
+              <div class="feature-icon glyphicon glyphicon-pencil"></div>
+              <h4>Create Events Instantly</h4>
+              <p>Students, not just admins, can post events with a few clicks.</p>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="feature-card">
+              <div class="feature-icon glyphicon glyphicon-heart"></div>
+              <h4>Smart Interest Matching</h4>
+              <p>Take a quiz or pick tags — Waddle filters events just for you.</p>
+            </div>
+          </div>
+        </div>
+        <!-- IMAGE GRID -->
+        <div class="row feature-image-grid fade-in">
+          <div class="col-xs-12 col-sm-6">
+            <img src="{% static 'users/images/splash/explore.png' %}"
+                 alt="Explore Feature">
+          </div>
+          <div class="col-xs-12 col-sm-6">
+            <img src="{% static 'users/images/splash/create.png' %}"
+                 alt="Create Feature">
+          </div>
+        </div>
+        <div class="row feature-image-grid" style="margin-top: 30px;">
+          <div class="col-xs-12 col-sm-6">
+            <img src="{% static 'users/images/splash/quiz.png' %}" alt="Quiz Feature">
+          </div>
+          <div class="col-xs-12 col-sm-6">
+            <img src="{% static 'users/images/splash/account.png' %}"
+                 alt="Account Feature">
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- TEAM SECTION -->
+    <div class="team-section">
+      <div class="container">
+        <h2>Built by Gamecocks, For Gamecocks</h2>
+        <p class="lead">Meet the team behind Waddle!</p>
+        <div class="row">
+          <div class="col-sm-4">
+            <div class="team-box">
+              <h4>Wiley Austin</h4>
+              <a href="https://github.com/wlyastn" target="_blank">GitHub</a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="team-box">
+              <h4>Kennedy Marren</h4>
+              <a href="https://github.com/kmarren" target="_blank">GitHub</a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="team-box">
+              <h4>Will Tate</h4>
+              <a href="https://github.com/whtate" target="_blank">GitHub</a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="team-box">
+              <h4>Kevin Francis</h4>
+              <a href="https://github.com/kfrancis2017" target="_blank">GitHub</a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="team-box">
+              <h4>Luke Law</h4>
+              <a href="https://github.com/law14" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </div>
+        <p class="text-muted" style="margin-top: 20px;">
+          Check out our <a href="https://github.com/SCCapstone/midjourney" target="_blank"><strong>GitHub
+          repository</strong></a>!
+        </p>
+      </div>
+    </div>
+    <!-- INFO SECTION -->
+    <div class="info-section">
+      <div class="container text-center">
+        <h2>Waddle: Connecting You to the Heart of UofSC</h2>
+        <p class="lead">
+          Waddle is a student-developed app designed to enhance your college experience.
+          <strong>Watch the demo below:</strong>
+        </p>
+        <!-- Embed Video -->
+        <div class="embed-responsive embed-responsive-16by9"
+             style="margin-top: 30px;">
+          <iframe class="embed-responsive-item"
+                  src="https://www.youtube.com/embed/VkuWQot28Zo?si=JIZKLGZ0rt342em2"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="container">
+        <p>&copy; 2025 Waddle. All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const fadeEls = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    fadeEls.forEach(el => observer.observe(el));
+  });
+  </script>
+</html>
